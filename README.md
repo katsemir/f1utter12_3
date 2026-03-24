@@ -1,3 +1,5 @@
+[![Flutter CI](https://github.com/katsemir/f1utter12_3/actions/workflows/flutter_ci.yml/badge.svg)](https://github.com/katsemir/f1utter12_3/actions/workflows/flutter_ci.yml)
+
 Практична робота 12.3 Варіант 1
 Структура
 ```text
